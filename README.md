@@ -28,5 +28,5 @@ C# ve Windows Forms ile geliştirilmiş, notları JSON formatında kalıcı olar
 - Notlar yerel `notes.json` dosyasında saklanır; bulut senkronizasyonu yoktur.
 
 ## Öğrenci Bilgileri
-- **Ad Soyad:** [Adın Soyadın]
-- **Öğrenci Numarası:** [Öğrenci Numaran]
+- **Ad Soyad:** Pelinay Koşan
+- **Öğrenci Numarası:** 250542002
