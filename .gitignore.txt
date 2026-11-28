@@ -1,6 +1,0 @@
-Kod snippet'i
-[Bb]in/
-[Oo]bj/
-.vs/
-*.user
-*.suo

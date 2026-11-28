@@ -21,7 +21,8 @@ C# ve Windows Forms ile geliştirilmiş, notları JSON formatında kalıcı olar
 
 ## Ekran Görüntüleri
 ![Not Defteri Ana Ekran](screenshots/ekran1.png)
-![Not Kaydetme ve Dışa Aktarma](screenshots/ekran2.png)
+![Not Arama ve Filtreleme](screenshots/ekran2.png)
+![Not Kaydetme ve TXT Dışa Aktarma](screenshots/ekran3.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Notlar yerel `notes.json` dosyasında saklanır; bulut senkronizasyonu yoktur.
